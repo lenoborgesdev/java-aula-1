@@ -117,5 +117,19 @@ public class Main {
         System.out.println("Uptime em minutos: " + uptimeMinutos);
         System.out.println("Uptime em horas: " + uptimeHoras);
         System.out.println("Uptime em dias: " + uptimeDias);
+
+        // Switch Case
+        System.out.println("--- Sistema de cadastro ---");
+        System.out.println("1. Cadastrar");
+        System.out.println("2. Ler cadastros");
+        System.out.println("0. Sair");
+        int input = sc.nextInt();
+
+        switch(input){
+            case 1 -> System.out.println("Iniciando cadastro.");
+            case 2 -> System.out.println("Lista de cadastros");
+            case 0 -> System.out.println("Até mais!");
+            default -> System.out.println("Valor inválido!");
+        }
     }
 }
